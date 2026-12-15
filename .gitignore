@@ -2,5 +2,6 @@ node_modules
 dist
 zrzuty
 # Demo fonts: licensed for personal use only, not redistributed
-public/fonts/kampione.otf
-public/fonts/pask.otf
+public/fonts/Kampione-DEMO.otf
+public/fonts/Pask-Personal Use.otf
+public/fonts/Terms of Use End User Lisence Agreement.txt

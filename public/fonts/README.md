@@ -13,10 +13,13 @@ Kampione and Pask are not stored in this repository, because their licences do n
 They are downloaded automatically from dafont.com on `npm run dev` and `npm run build`
 (or manually with `npm run fonts`).
 
-| File           | Font     | Source                               |
-| -------------- | -------- | ------------------------------------ |
-| `kampione.otf` | Kampione | https://www.dafont.com/kampione.font |
-| `pask.otf`     | Pask     | https://www.dafont.com/pask.font     |
+| File                    | Font     | Source                               |
+| ----------------------- | -------- | ------------------------------------ |
+| `Kampione-DEMO.otf`     | Kampione | https://www.dafont.com/kampione.font |
+| `Pask-Personal Use.otf` | Pask     | https://www.dafont.com/pask.font     |
+
+The files keep their original names and are not modified, as the Pask licence requires. Pask's licence
+(`Terms of Use End User Lisence Agreement.txt`) is saved next to it.
 
 If the download fails, the site still works with the fallback fonts (Unbounded and Gloock).
 
