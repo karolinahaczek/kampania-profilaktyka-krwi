@@ -1,0 +1,6 @@
+node_modules
+dist
+zrzuty
+# Demo fonts: licensed for personal use only, not redistributed
+public/fonts/kampione.otf
+public/fonts/pask.otf
