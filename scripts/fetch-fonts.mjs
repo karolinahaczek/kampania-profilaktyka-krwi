@@ -1,4 +1,5 @@
-// Downloads the demo fonts from dafont into public/fonts, since their licence does not allow keeping them in the repo.
+// Downloads the demo fonts from dafont into public/fonts. They are licensed for personal, non-commercial use only
+// (this is a private study project), and the licence does not allow keeping them in the repo.
 // Runs before `npm run dev` and `npm run build`; fonts that are already there are skipped.
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { inflateRawSync } from 'node:zlib';

@@ -1,13 +1,24 @@
-# Fonty
+# Fonts
 
-Kampione i Pask nie są w repozytorium, bo ich licencja (wersja demo) nie pozwala na udostępnianie.
-Pobierają się same z dafont.com przy `npm run dev` i `npm run build` (albo ręcznie: `npm run fonts`).
+## Licence notice
 
-| Plik           | Font     | Źródło                               |
+Kampione and Pask are used here in their free demo / personal-use versions, solely for a private,
+non-commercial study project. They are not used for any commercial purpose, and this project must not be
+used commercially with these fonts. Any commercial use requires buying a commercial licence from the
+font authors.
+
+## Where the files come from
+
+Kampione and Pask are not stored in this repository, because their licences do not allow redistribution.
+They are downloaded automatically from dafont.com on `npm run dev` and `npm run build`
+(or manually with `npm run fonts`).
+
+| File           | Font     | Source                               |
 | -------------- | -------- | ------------------------------------ |
 | `kampione.otf` | Kampione | https://www.dafont.com/kampione.font |
 | `pask.otf`     | Pask     | https://www.dafont.com/pask.font     |
 
-Jeśli pobieranie się nie uda, strona działa dalej z fontami zastępczymi (Unbounded i Gloock).
+If the download fails, the site still works with the fallback fonts (Unbounded and Gloock).
 
-LT Wave (`lt-wave-*.otf`) jest na licencji OFL (`LT-Wave-OFL.txt`), więc jest w repozytorium.
+LT Wave (`lt-wave-*.otf`) is licensed under the SIL Open Font License (`LT-Wave-OFL.txt`), so it is included
+in the repository.
